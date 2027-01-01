@@ -1,11 +1,13 @@
-# Technical Slide Architect 2.0
+# Technical Slide Architect 2.1
 
 Technical Slide Architect is a set of instructions for an AI assistant that creates and revises engineering presentations. It connects a physical question to a diagram, a calculation and, where useful, a simulation that students can interpret.
 
 ## Choose one starting point
 
 - **For a project**, review [AGENTS.md](AGENTS.md) and merge it into the instructions at the root of the working directory. It covers editable PowerPoint decks and standalone offline HTML lessons. Preserve any stricter local confidentiality requirements.
-- **For a PowerPoint conversation**, attach [the portable prompt](TECHNICAL%20SLIDE%20ARCHITECT%202.0.txt) as instructions. Identify the source, the intended audience, the approved visual reference and what may change.
+- **For a conversation**, attach [the complete portable prompt](TECHNICAL%20SLIDE%20ARCHITECT%202.1.txt) as instructions. Identify the source, the intended audience, the approved visual reference and what may change.
+
+Both files contain the same instructions. Version 2.1 brings back three operating modes, guidance on covers and illustrated lists, layout tests and a final check for missing content. See [how the four earlier versions were combined](CONSOLIDATION.md).
 
 The public edition uses generic instructions for choosing a template. Supply your own authorized files. No course presentations, corporate templates, software or add-ins are bundled.
 
@@ -31,6 +33,7 @@ The instructions do not install tools or run a simulation on their own. Review s
 | [Early prompt](history/early/TECHNICAL%20SLIDE%20ARCHITECT.txt) | Portuguese | Engineering presentation design, slide masters, mathematical notation and circuit drawing |
 | [Expanded prompt](history/legacy/TECHNICAL%20SLIDE%20ARCHITECT.txt) | Portuguese | SI prefixes, American circuit symbols, Inductor2, meaningful colors, chart selection and illustrations for equations |
 | [Project guide before 2.0](history/pre-2.0/AGENTS.before-2.0.md) | English | Project instructions for editable PowerPoint, offline HTML, engineering checks and source preservation |
-| [2.0](AGENTS.md) | English | Focused revisions, source-bearing figures, reproducible studies and synchronized animation checks |
+| [2.0 project guide](history/2.0/AGENTS.2.0.md) and [PowerPoint prompt](history/2.0/TECHNICAL%20SLIDE%20ARCHITECT%202.0.txt) | English | Focused revisions, editable figures, reproducible studies and synchronized animation checks |
+| [2.1 project guide](AGENTS.md) and [portable prompt](TECHNICAL%20SLIDE%20ARCHITECT%202.1.txt) | English | Consolidated design, teaching, production, simulation and verification guidance |
 
-The three historical documents are preserved byte for byte. Duplicate copies were consolidated. The snapshot labels describe the recovered documents and do not assign retrospective release numbers. The project guide is kept under a different filename so it cannot override the current instructions. The two current formats share the same PowerPoint guidance.
+The historical documents are preserved byte for byte. Duplicate copies were consolidated. The snapshot labels describe the recovered documents and do not assign retrospective release numbers. Historical project guides use distinct filenames so they cannot override the current instructions.
